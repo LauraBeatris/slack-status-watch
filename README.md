@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6826875571">App Store</a> · <a href="https://www.wriststatus.com">Website</a>
+  <a href="https://www.wriststatus.com">Website</a>
 </p>
 
 ## Development

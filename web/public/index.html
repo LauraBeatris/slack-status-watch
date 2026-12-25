@@ -4,11 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Status for Slack: Set Your Slack Status from Apple Watch</title>
-<meta name="description" content="Set your Slack status from your Apple Watch with one tap. Presets for lunch, meetings and focus time that clear themselves. Free for iPhone and Apple Watch.">
+<meta name="description" content="Set your Slack status from your Apple Watch with one tap. Presets for lunch, meetings and focus time that clear themselves. Open source, for iPhone and Apple Watch.">
 <link rel="canonical" href="https://www.wriststatus.com/">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#fbfbfa">
-<meta name="apple-itunes-app" content="app-id=6826875571">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
@@ -42,18 +41,17 @@
       "inLanguage": "en"
     },
     {
-      "@type": "MobileApplication",
+      "@type": "SoftwareSourceCode",
       "name": "Status for Slack",
       "description": "Set your Slack status from your Apple Watch with one tap. Presets clear themselves after a set time, and Siri and Shortcuts work on both devices.",
       "url": "https://www.wriststatus.com/",
-      "downloadUrl": "https://apps.apple.com/app/id6826875571",
-      "installUrl": "https://apps.apple.com/app/id6826875571",
+      "codeRepository": "https://github.com/LauraBeatris/slack-status-watch",
+      "programmingLanguage": "Swift",
       "image": "https://www.wriststatus.com/og.png",
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "iOS, watchOS",
+      "runtimePlatform": "iOS, watchOS",
       "featureList": ["Set your Slack status from Apple Watch", "Status presets that clear themselves", "Siri and Shortcuts actions", "Custom Slack emoji"],
-      "author": { "@type": "Person", "name": "Laura Serafim", "url": "https://github.com/LauraBeatris" },
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      "author": { "@type": "Person", "name": "Laura Serafim", "url": "https://github.com/LauraBeatris" }
     }
   ]
 }
@@ -352,21 +350,6 @@
   .closing h2 { margin-top: 28px; }
   .closing p { margin-top: 14px; max-width: 26em; color: var(--muted); font-size: 1.0625rem; text-wrap: pretty; }
   .closing .cta { margin-top: 28px; }
-  .slack-install { display: grid; justify-items: center; gap: 12px; margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--line); width: min(100%, 420px); }
-  .slack-install p { margin: 0; font-size: .875rem; color: var(--faint); }
-  /* Built here rather than Slack's PNG, whose baked-in grey border and square-ish corners fought the page */
-  .slack-button {
-    display: inline-flex; align-items: center; gap: 10px; height: 44px; padding-inline: 18px 20px;
-    border-radius: 999px; background: var(--surface); color: var(--ink);
-    font-size: .9375rem; font-weight: 500; letter-spacing: -.005em; text-decoration: none; white-space: nowrap;
-    box-shadow: 0 0 0 1px var(--line), 0 1px 2px rgba(17, 17, 19, .05), 0 4px 12px rgba(17, 17, 19, .04);
-    transition: transform 160ms var(--ease-out), box-shadow 200ms ease;
-  }
-  .slack-button b { font-weight: 700; }
-  .slack-button svg { width: 18px; height: 18px; flex: none; }
-  .slack-button:active { transform: scale(.97); }
-  @media (hover: hover) { .slack-button:hover { box-shadow: 0 0 0 1px rgba(0, 0, 0, .12), 0 1px 2px rgba(17, 17, 19, .06), 0 6px 16px rgba(17, 17, 19, .07); } }
-  .slack-button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
   /* Footer */
   .site-footer {
@@ -412,8 +395,7 @@
     /* Ticks fade where they would have been drawn */
     .row-check, .row[aria-pressed="true"][data-redraw] .row-check, .pill[data-redraw] .pill-check svg { clip-path: none; }
     .row[aria-pressed="true"] .row-check, .pill-check svg { transition: opacity 200ms ease; }
-    .button:active, .row:active, .slack-install a:active { transform: none; }
-    .slack-install a:active { opacity: .6; transition: opacity 0s; }
+    .button:active, .row:active { transform: none; }
   }
 
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -453,7 +435,7 @@
   </a>
   <nav aria-label="Site">
     <a href="/support">Support</a>
-    <a class="button button-dark button-small" href="https://apps.apple.com/app/id6826875571">Download</a>
+    <a class="button button-dark button-small" href="https://github.com/LauraBeatris/slack-status-watch">GitHub</a>
   </nav>
 </header>
 
@@ -463,10 +445,10 @@
     <h1>Your Slack status,<span> on your wrist.</span></h1>
     <p class="lede">Tap a preset on your Apple Watch. Your status is set before your arm is back down.</p>
     <div class="cta">
-      <a class="button button-dark" href="https://apps.apple.com/app/id6826875571">Download on the App Store</a>
+      <a class="button button-dark" href="https://github.com/LauraBeatris/slack-status-watch">View on GitHub</a>
       <a class="button button-light" href="#how">How it works</a>
     </div>
-    <p class="note">Free for iPhone and Apple Watch</p>
+    <p class="note">Open source, for iPhone and Apple Watch</p>
   </section>
 
   <section class="wrap" aria-label="Try the watch app">
@@ -620,7 +602,7 @@
     <div class="steps-layout">
       <div class="section-head reveal">
         <p class="eyebrow">How it works</p>
-        <h2 id="steps-title">Set up in a minute.</h2>
+        <h2 id="steps-title">Build it, then tap.</h2>
         <p>Three steps, then it's one tap from your wrist.</p>
       </div>
       <ol class="steps">
@@ -630,13 +612,13 @@
             <div class="card-visual" aria-hidden="true">
               <div class="ui store">
                 <img src="/apple-touch-icon.png" width="44" height="44" alt="" loading="lazy">
-                <div>Status for Slack<small>Productivity</small></div>
-                <span class="get">Get</span>
+                <div>Status for Slack<small>Code on GitHub</small></div>
+                <span class="get">Clone</span>
               </div>
             </div>
             <div>
-              <h3>Get the app</h3>
-              <p>Download Status for Slack on your iPhone. The watch app comes with it.</p>
+              <h3>Build the app</h3>
+              <p>Clone the code, create your Slack app from the manifest, and run it on your iPhone from Xcode. The watch app comes with it.</p>
             </div>
           </div>
         </li>
@@ -681,7 +663,7 @@
     <div class="faq-list">
       <article class="reveal">
         <h3>How do I set my Slack status from my Apple Watch?</h3>
-        <p>Install Status for Slack, sign in with Slack on your iPhone, then open the app on your watch and tap a preset. Your status and emoji update in Slack right away.</p>
+        <p>Build Status for Slack from the source, sign in with Slack on your iPhone, then open the app on your watch and tap a preset. Your status and emoji update in Slack right away.</p>
       </article>
       <article class="reveal">
         <h3>Can my Slack status clear itself automatically?</h3>
@@ -693,21 +675,21 @@
       </article>
       <article class="reveal">
         <h3>Does it work with my company&rsquo;s Slack workspace?</h3>
-        <p>It works with any Slack workspace. Some workspaces only allow apps an admin has approved, so you may need to ask yours. You can also <a href="https://status-for-slack.vercel.app/api/slack/install">add it to your workspace</a> from here first. <a href="/support">More help</a></p>
+        <p>It works with any Slack workspace. Some workspaces only allow apps an admin has approved, so you may need to ask yours to approve the Slack app you create. <a href="/support">More help</a></p>
+      </article>
+      <article class="reveal">
+        <h3>Is it on the App Store?</h3>
+        <p>Not anymore. Status for Slack is open source now: the code is <a href="https://github.com/LauraBeatris/slack-status-watch">on GitHub</a>, and you can build it for your own iPhone and Apple Watch. If you installed it before, you can keep using it.</p>
       </article>
     </div>
   </section>
 
   <section class="wrap closing reveal">
     <img src="/apple-touch-icon.png" width="80" height="80" alt="Status for Slack app icon" loading="lazy">
-    <h2>Free for iPhone and Apple Watch</h2>
-    <p>You'll need a Slack workspace. Some workspaces ask an admin to approve new apps.</p>
+    <h2>Open source, for iPhone and Apple Watch</h2>
+    <p>You'll need a Mac with Xcode and a Slack workspace. Some workspaces ask an admin to approve new apps.</p>
     <div class="cta">
-      <a class="button button-dark" href="https://apps.apple.com/app/id6826875571">Download on the App Store</a>
-    </div>
-    <div class="slack-install">
-      <p>Adding it to your Slack workspace first, or approving it for your team?</p>
-      <a class="slack-button" href="https://status-for-slack.vercel.app/api/slack/install"><svg viewBox="0 0 122.8 122.8" aria-hidden="true"><path d="M25.8 77.6c0 7.1-5.8 12.9-12.9 12.9S0 84.7 0 77.6s5.8-12.9 12.9-12.9h12.9v12.9zm6.5 0c0-7.1 5.8-12.9 12.9-12.9s12.9 5.8 12.9 12.9v32.3c0 7.1-5.8 12.9-12.9 12.9s-12.9-5.8-12.9-12.9V77.6z" fill="#e01e5a"/><path d="M45.2 25.8c-7.1 0-12.9-5.8-12.9-12.9S38.1 0 45.2 0s12.9 5.8 12.9 12.9v12.9H45.2zm0 6.5c7.1 0 12.9 5.8 12.9 12.9s-5.8 12.9-12.9 12.9H12.9C5.8 58.1 0 52.3 0 45.2s5.8-12.9 12.9-12.9h32.3z" fill="#36c5f0"/><path d="M97 45.2c0-7.1 5.8-12.9 12.9-12.9s12.9 5.8 12.9 12.9-5.8 12.9-12.9 12.9H97V45.2zm-6.5 0c0 7.1-5.8 12.9-12.9 12.9s-12.9-5.8-12.9-12.9V12.9C64.7 5.8 70.5 0 77.6 0s12.9 5.8 12.9 12.9v32.3z" fill="#2eb67d"/><path d="M77.6 97c7.1 0 12.9 5.8 12.9 12.9s-5.8 12.9-12.9 12.9-12.9-5.8-12.9-12.9V97h12.9zm0-6.5c-7.1 0-12.9-5.8-12.9-12.9s5.8-12.9 12.9-12.9h32.3c7.1 0 12.9 5.8 12.9 12.9s-5.8 12.9-12.9 12.9H77.6z" fill="#ecb22e"/></svg><span>Add to <b>Slack</b></span></a>
+      <a class="button button-dark" href="https://github.com/LauraBeatris/slack-status-watch">View on GitHub</a>
     </div>
   </section>
 </main>
@@ -718,6 +700,7 @@
     <ul>
       <li><a href="/support">Support</a></li>
       <li><a href="/privacy">Privacy</a></li>
+      <li><a href="https://github.com/LauraBeatris/slack-status-watch">GitHub</a></li>
     </ul>
   </div>
 </footer>
